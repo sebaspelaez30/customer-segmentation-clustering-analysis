@@ -1,4 +1,3 @@
-```md
 # Segmentación de Clientes para Estrategia de Marketing
 
 ## Descripción del Proyecto
@@ -66,4 +65,3 @@ Los clusters se diferencian principalmente por una **dimensión de valor del cli
 - Scikit-learn  
 - Matplotlib, Seaborn  
 - Jupyter Notebook
-``
